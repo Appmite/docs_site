@@ -16,3 +16,7 @@ O portal consolida o uso independente e integrado dos subprodutos da [organizaç
 ## D3. Operação
 
 Publicação estática planejada via GitHub Pages em docs.appmiteUI.jcem.pro. Conferir busca, rotas profundas, navegação por teclado, histórico, base path, links sem sessão, idiomas e G5. Exemplo que só funciona com dependência herdada da página reprova. Validar em ambiente limpo e manter a versão anterior em caso de falha. FT-038 responde pelo conteúdo de origem, FT-004 pelos casos de demonstração e FT-035 pelos limites de publicação.
+
+## D4. Demonstrações e procedência
+
+O portal deve manter fichas por versão e conservar a distinção entre capacidade especificada, exemplo executado e suporte homologado. Aplicar os [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md) conforme a [matriz local](MANUAL.md).
