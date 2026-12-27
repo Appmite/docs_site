@@ -1,0 +1,56 @@
+# Como planejar e verificar um tema externo
+
+Guia de autoria para D4.5. Aplicar o [contrato de temas](https://github.com/Appmite/RCF-transversal/blob/dev/TEMAS.md), a [matriz de componentes](https://github.com/Appmite/componentes/blob/dev/MATRIZ-REUSO.md) e o [contrato de layout](https://github.com/Appmite/Appmite/blob/dev/RCF.md). O catálogo descreve requisitos. Ainda não há neste guia uma API de estilos liberada para uso.
+
+## De que o autor realmente precisa
+
+1. Escolher versão, formato, base entre os dois padrões, superfícies e estados que se pretende cobrir. Conferir se a versão publica os papéis e as partes necessários. Se faltar um ponto legítimo, documentar a lacuna no produtor. Não alcançar o elemento por sua posição entre irmãos.
+2. Identificar a menor liberdade necessária na tabela a seguir. Trabalhar sempre com claro e escuro. Para economizar, manter o que já funciona na base. A omissão herda o valor previsto para aquele modo, inclusive para uma parte nova compatível.
+3. Conferir os pares efetivos em cada estado. Uma nova cor principal pode afetar texto sobre ação, foco e seleção. Testar o conjunto mesmo quando a mudança declarada se limita a uma cor.
+4. Entregar **um arquivo CSS próprio por tema externo e versão**, fora do projeto. Incluir os dois modos ali. O consumidor decide onde hospedá-lo e se o ativa. Manter fontes de design, registros de verificação e ferramentas com o autor. Sem manifesto adicional obrigatório, instalação no projeto ou pedido a provedor de tema.
+5. Confirmar compatibilidade, escopo e procedência antes de habilitar a folha. Escolher a base funcional antes da extensão. Verificar o retorno à base ao remover ou perder o arquivo. Mudança de modo não troca o arquivo.
+
+| Objetivo do autor | Nível | Mínimo a especificar | Exercício obrigatório |
+|---|---|---|---|
+| Trocar a identidade cromática | Simples | somente os papéis de cor alterados por modo | conferir a mesma ação em botão, diálogo e lista, junto a erro e foco |
+| Suavizar contornos, compactar campos ou mudar alinhamento | Avançado | função geral e apenas os desvios de família ou parte necessários | testar dois campos adjacentes, grade com divisórias e alça dupla sem perda de alvo ou salto no foco |
+| Redistribuir cabeçalho, região auxiliar e conteúdo | Pleno | áreas públicas existentes, dimensões disponíveis, comportamento estreito e revisão de estrutura | comparar DOM, leitura, Tab e retorno ao mesmo elemento antes e depois. Se exigir mover o nó, interromper o redesenho |
+
+Uma troca de fonte ou raio transforma em avançado até um arquivo de poucas linhas. O autor de paleta não precisa redefinir por controle os estados cuja reserva continuará válida. Se a modificação só pretende espessar separadores internos de uma grade, começar pela parte da grade. Mudar a função de toda a família só quando outras coleções também devem ser afetadas.
+
+## Folha de decisão do autor
+
+| Campo a registrar pelo autor | Exemplo de preenchimento de planejamento |
+|---|---|
+| Identidade, revisão e origem | identificador exclusivo do consumidor, primeira revisão, distribuição própria |
+| Base e compatibilidade | referência Linha nos dois modos, restringir ao contrato da versão verificada. Enquanto não houver versão aprovada, manter como estudo |
+| Nível e escopo | simples, região local com E001, E017, E019 e E032. Incluir painel deslocado. Irmão continua na base |
+| Mudança | par de conteúdo e superfície de ação por modo. Preservar as métricas da base e rever estados derivados |
+| Reserva | base do mesmo modo se ausente, recusar arquivo inválido antes da ativação, manter última revisão íntegra para reversão |
+| Provas | pares efetivos, estados concorrentes, acessibilidade, motores e dispositivos, ordem de folhas, custos por corpo, falha e retorno |
+| Decisão | registrar combinações aprovadas, limitações e alterações que obrigam nova avaliação |
+
+O registro de decisão não faz parte do carregamento. No percurso de documentação futura, mostrar separadamente o que é valor de autoria, nome público da versão, valor herdado e resultado computado, incluindo a origem da substituição vencedora. Não inferir chave de CSS a partir dos nomes desta ficha.
+
+## Caso medido nos quatro desenhos existentes
+
+Nos [SVGs do formulário de 320 px](https://github.com/Appmite/componentes/tree/dev/docs/prototipos/ampliacao), calcular contraste sRGB pela definição de [luminância relativa da WCAG 2.2](https://www.w3.org/TR/WCAG22/#dfn-relative-luminance). Usar o primeiro texto sobre o segundo retângulo, o segundo texto sobre o primeiro retângulo e o traço do terceiro e quarto retângulos sobre o preenchimento do cabeçalho, igual ao interior dos campos. Razões para 1 arredondadas só para exibição.
+
+| Referência | Marca no cabeçalho | Título na página | Borda no campo | Erro no campo | Raio e traço do primeiro campo em unidades SVG |
+|---|---:|---:|---:|---:|---|
+| Linha claro | 7,636 | 14,888 | 7,731 | 7,566 | 5 e 2 |
+| Linha escuro | 8,700 | 16,923 | 8,978 | 8,640 | 5 e 2 |
+| Acervo claro | 8,065 | 12,275 | 6,253 | 7,812 | 16 e 2 |
+| Acervo escuro | 9,621 | 15,290 | 8,979 | 8,062 | 16 e 2 |
+
+Os 16 pares medidos superam 4,5 para 1. A mudança de modo conserva a geometria observada dentro de cada referência. A variação entre referências muda raio e tipografia. Seria insuficiente modelá-la só por cor. O traço comum de duas unidades permite estudar um valor compartilhado. Não prova que todo contorno deveria ter essa espessura.
+
+Dois contraexemplos de texto regular em fundo opaco devem ser recusados. Branco sobre #F0F2F4 dá 1,122 para 1. A cor #705290 sobre #142030 dá 2,579 para 1. Verificar sempre o fundo composto real. Os desenhos não provam foco, contraste externo da borda, erro comunicado sem cor, leitores de tela ou navegação funcional.
+
+## Roteiro de aceitação
+
+- **Sem arquivo** conferir os quatro contextos internos sem solicitações de terceiros. Repetir com folha ausente, bloqueada, desatualizada e removida. Não obter tela em branco nem perder texto digitado.
+- **Com arquivo** conferir os dois modos, preferência automática, substituição local, vizinho com outra identidade, escopo aninhado e painel deslocado. Inverter a ordem de carregamento e simular chegada tardia. A reserva interna não pode vencer uma substituição válida pela ordem de rede.
+- **Com interação** deixar um erro no campo, abrir diálogo por teclado, trocar modo, fechar e verificar origem, rolagem, valor, foco e anúncio único. Repetir em direção oposta, com ampliação, cores forçadas e movimento reduzido.
+- **Com mudança de versão** comparar papéis, partes e métricas por formato. Nova região pode herdar uma função existente. Remoção de parte usada por tema pleno requer transição e nova validação. Reverter o par incompatível sem alterar a folha do terceiro no projeto.
+- **Com medição** separar bytes e pedidos do produto dos de cada arquivo escolhido. Comparar primeira visita, cache, troca de modo e de identidade pelo [estudo de custo](https://github.com/Appmite/RCF-transversal/blob/dev/MEDICOES-TEMAS.md). Uma paleta sintética não constitui orçamento de rede nem homologação.
