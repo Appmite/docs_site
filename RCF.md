@@ -34,3 +34,9 @@ Vincular [composição](https://github.com/Appmite/Appmite/blob/dev/docs/prototi
 ### D4.3 Descoberta de controles
 
 Consultar o [catálogo de componentes](https://github.com/Appmite/componentes/blob/dev/CATALOGO.md) e seu [índice de nomes](https://github.com/Appmite/componentes/blob/dev/ORIGENS.md). A busca por alias ou tarefa deve remeter ao ID de destino e à versão. Exibir separadamente categoria de uso, estado de entrega, formato e nível de compatibilidade. Uma pesquisa por grade precisa distinguir tabela, edição por célula e coleção de cartões. Um item só especificado pode expor requisitos e desenhos com estado identificado. Nunca oferecer exemplo de instalação como se já existisse uma versão compatível.
+
+### D4.4 Evidência e equivalência de comportamento
+
+Vincular o nome de cada controle à sua [ficha de planejamento](https://github.com/Appmite/componentes/blob/dev/especificacoes/README.md) pelo ID do [catálogo](https://github.com/Appmite/componentes/blob/dev/CATALOGO.md). Ao apresentar uma opção, distinguir a intenção no Appmite, o termo de origem, a configuração suportada pela versão escolhida e a evidência de execução. Não gerar documentação pública de API a partir de identificadores coletados de bibliotecas. Usar os [casos de regressão](https://github.com/Appmite/componentes/blob/dev/especificacoes/CASOS.md) como roteiros de prova. Informar a alternativa disponível sem script e o efeito que ela não cobre.
+
+As [capacidades com referência comercial](https://github.com/Appmite/componentes/blob/dev/especificacoes/AMPLIADO.md) seguem as mesmas regras de descoberta e acesso de qualquer controle do projeto. A denominação de uma edição externa cabe somente na atribuição da fonte. Não criar filtro de pagamento, símbolo de bloqueio ou promessa de funcionamento com base na comparação.
