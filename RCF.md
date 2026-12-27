@@ -30,3 +30,7 @@ Aplicar o [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/
 Começar pela tarefa e o menor exemplo válido. Expor opcionais, compatibilidade, composição e migração em níveis posteriores, mantendo restrições e custo visíveis antes da escolha. Oferecer o caso sem adaptador antes da integração. Verificar se a pessoa identifica a dependência opcional e consegue removê-la sem perder o caso básico. Testar um caminho direto por URL para a versão e o estado documentados.
 
 Vincular [composição](https://github.com/Appmite/Appmite/blob/dev/docs/prototipos/estudio/README.md) e [formulário ampliado](https://github.com/Appmite/componentes/blob/dev/docs/prototipos/ampliacao/README.md) como desenhos. Na demonstração executável, cotejar erro local, falha de rede e recusa de configuração com C1.1 e C5.1 globais. Registrar o que muda em foco, anúncio, envio e seleção de tema. Não prometer recuperação por ação desenhada.
+
+### D4.3 Descoberta de controles
+
+Consultar o [catálogo de componentes](https://github.com/Appmite/componentes/blob/dev/CATALOGO.md) e seu [índice de nomes](https://github.com/Appmite/componentes/blob/dev/ORIGENS.md). A busca por alias ou tarefa deve remeter ao ID de destino e à versão. Exibir separadamente categoria de uso, estado de entrega, formato e nível de compatibilidade. Uma pesquisa por grade precisa distinguir tabela, edição por célula e coleção de cartões. Um item só especificado pode expor requisitos e desenhos com estado identificado. Nunca oferecer exemplo de instalação como se já existisse uma versão compatível.
