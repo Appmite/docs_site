@@ -20,3 +20,7 @@ Publicação estática planejada via GitHub Pages em docs.appmiteUI.jcem.pro. Co
 ## D4. Demonstrações e procedência
 
 O portal deve manter fichas por versão e conservar a distinção entre capacidade especificada, exemplo executado e suporte homologado. Aplicar os [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md) conforme a [matriz local](MANUAL.md).
+
+### D4.1 Demonstração sem confusão de versões
+
+Aplicar o [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md) a cada exemplo. Os [roteiros por componente](ROTEIROS.md) distinguem visualização, operação simulada e execução. Manter o código e as referências de origem no titular. Links para serviços dependem de prova da revisão publicada.

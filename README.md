@@ -17,3 +17,5 @@ JeanCarloEM
 ## Licença
 
 [Mozilla Public License 2.0](LICENSE)
+
+O [guia por componente](ROTEIROS.md) liga os dez módulos às evidências verificadas e às limitações de cada formato.
