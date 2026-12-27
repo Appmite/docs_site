@@ -2,6 +2,21 @@
 
 Guia de autoria para D4.5. Aplicar o [contrato de temas](https://github.com/Appmite/RCF-transversal/blob/dev/TEMAS.md), a [matriz de componentes](https://github.com/Appmite/componentes/blob/dev/MATRIZ-REUSO.md) e o [contrato de layout](https://github.com/Appmite/Appmite/blob/dev/RCF.md). O catálogo descreve requisitos. Ainda não há neste guia uma API de estilos liberada para uso.
 
+## Descobrir se uma parte aceita o ajuste
+
+Abra o [catálogo](https://github.com/Appmite/componentes/blob/dev/CATALOGO.md), escolha o componente e leia **Personalização** após a base sem script. Consulte a [norma de propriedades e partes](https://github.com/Appmite/componentes/blob/dev/PERSONALIZACAO.md) para interpretar o nível e a unidade. Use a revisão correspondente à versão de destino. A ficha de planejamento orienta a proposta. A lista pública efetivamente comprovada naquela versão limita a entrega.
+
+Por exemplo, considere um painel com [filtro de duas alças](https://github.com/Appmite/componentes/blob/dev/especificacoes/B018.md#b032) e [grade interativa](https://github.com/Appmite/componentes/blob/dev/especificacoes/A033.md#a033).
+
+1. Para mudar as cores, identifique na linha **Simples** os papéis usados pela pista, pelo intervalo, pelas alças e pela seleção na grade. Verifique todos os consumidores dos papéis alterados. Não deduza um nome de variável a partir do nome da parte.
+2. Se o pedido inclui engrossar a pista e afinar as divisões internas da grade, leia **Avançado** em ambos. Preserve o alvo das alças e a moldura externa. A folha inteira passa a avançada.
+3. Separar os rótulos dos extremos quando se aproximam ou levar os filtros próprios da grade a uma coluna exige **Pleno**. Posicionar um filtro independente fora da grade exige verificar também as regiões do hospedeiro. A grade não governa seus vizinhos.
+4. Leia **Preservar** em cada ficha. Aproxime as alças até o limite permitido, teste a regra de cruzamento e volte à célula em edição depois da troca. Rejeite a folha se trocar a identidade de um extremo, perder a célula ou alterar a escolha de colunas.
+
+Repita o percurso com cada padrão declarado compatível, em claro e escuro, primeiro sozinho, depois com o mesmo arquivo externo e por fim após sua retirada. Registre a base, a versão, o ID, a variante, a parte, o estado simultâneo, o nível mínimo e o resultado. Entregue as diferenças de todos os componentes juntos em um único arquivo externo por tema e versão.
+
+Se a ficha indicar **Sem acréscimo**, use somente as permissões anteriores. O [ícone](https://github.com/Appmite/componentes/blob/dev/especificacoes/E001.md#e008) aceita tinta e escala nas condições indicadas, sem redesenho interno. **Sem ajuste** desde a paleta protege a superfície inteira, como no [canal de anúncios](https://github.com/Appmite/componentes/blob/dev/especificacoes/A053.md#a062). Personalize a mensagem visível no componente que a apresenta.
+
 ## De que o autor realmente precisa
 
 1. Escolher versão, formato, base entre os dois padrões, superfícies e estados que se pretende cobrir. Conferir se a versão publica os papéis e as partes necessários. Se faltar um ponto legítimo, documentar a lacuna no produtor. Não alcançar o elemento por sua posição entre irmãos.
