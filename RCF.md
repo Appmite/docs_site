@@ -24,3 +24,9 @@ O portal deve manter fichas por versão e conservar a distinção entre capacida
 ### D4.1 Demonstração sem confusão de versões
 
 Aplicar o [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md) a cada exemplo. Os [roteiros por componente](ROTEIROS.md) distinguem visualização, operação simulada e execução. Manter o código e as referências de origem no titular. Links para serviços dependem de prova da revisão publicada.
+
+### D4.2 Percurso mínimo e recuperação
+
+Começar pela tarefa e o menor exemplo válido. Expor opcionais, compatibilidade, composição e migração em níveis posteriores, mantendo restrições e custo visíveis antes da escolha. Oferecer o caso sem adaptador antes da integração. Verificar se a pessoa identifica a dependência opcional e consegue removê-la sem perder o caso básico. Testar um caminho direto por URL para a versão e o estado documentados.
+
+Vincular [composição](https://github.com/Appmite/Appmite/blob/dev/docs/prototipos/estudio/README.md) e [formulário ampliado](https://github.com/Appmite/componentes/blob/dev/docs/prototipos/ampliacao/README.md) como desenhos. Na demonstração executável, cotejar erro local, falha de rede e recusa de configuração com C1.1 e C5.1 globais. Registrar o que muda em foco, anúncio, envio e seleção de tema. Não prometer recuperação por ação desenhada.
