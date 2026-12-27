@@ -4,6 +4,17 @@ Guia de autoria para D4.5. Aplicar o [contrato de temas](https://github.com/Appm
 
 ## Descobrir se uma parte aceita o ajuste
 
+Para localizar o nome exato, consulte a [matriz por ID](https://github.com/Appmite/componentes/blob/dev/VARIAVEIS.md) e o [registro de variáveis CSS](https://github.com/Appmite/RCF-transversal/blob/dev/VARIAVEIS.md). A matriz indica as funções candidatas. O registro contém nomes completos, tipo, unidade, alcance, valores nas duas bases e regras de herança. Antes de usar uma chave, confira se a versão e o formato escolhidos a leem naquela parte. Esta documentação especifica o contrato em projeto.
+
+| Intenção do autor | O que procurar | O que verificar |
+|---|---|---|
+| Mudar a ação de E001 em um tema simples | `--am1-action` e `--am1-on-action` no escopo do tema | Validar o conteúdo também em hover e press e o uso da mesma tinta na seleção. Conferir a separação entre ação e foco. Uma mudança de cor só nesse botão não é uma paleta simples. |
+| Aumentar o peso dos contornos em tema avançado | `--am1-edge` na região ou `--am1-control-edge` para o campo E019 | O contorno específico vence a reserva comum. Compare o campo com um cartão e um irmão fora da região. Não engrossar junto o foco e as divisórias. |
+| Afinar as linhas de A033 sem alterar uma tabela de leitura | `--am1-grid-width` na grade. Se omitida, vale `--am1-divider` onde a grade é renderizada | Trocar o separador no pai e no filho e retirar a exceção local. A grade segue o separador mais próximo e E015 mantém o seu. |
+| Redistribuir os filtros da grade em tema pleno | `--am1-region-min` e `--am1-region-weight` somente nas regiões liberadas | Conferir as regras de composição da versão. As chaves não criam uma coluna, não movem nós nem substituem a preferência de largura do usuário. |
+
+Se uma mudança desaparecer, confira o ID, a parte, o estado e a versão. Verifique então a grafia, a unidade, a camada, a fronteira de tema mais próxima e o valor computado no destino. Um número de peso não recebe unidade de comprimento. Uma referência já resolvida no pai pode ignorar o filho. Se a chave não existir naquele formato, conserve a base e registre a lacuna. Não tente adivinhar um nome privado abreviado.
+
 Abra o [catálogo](https://github.com/Appmite/componentes/blob/dev/CATALOGO.md), escolha o componente e leia **Personalização** após a base sem script. Consulte a [norma de propriedades e partes](https://github.com/Appmite/componentes/blob/dev/PERSONALIZACAO.md) para interpretar o nível e a unidade. Use a revisão correspondente à versão de destino. A ficha de planejamento orienta a proposta. A lista pública efetivamente comprovada naquela versão limita a entrega.
 
 Por exemplo, considere um painel com [filtro de duas alças](https://github.com/Appmite/componentes/blob/dev/especificacoes/B018.md#b032) e [grade interativa](https://github.com/Appmite/componentes/blob/dev/especificacoes/A033.md#a033).
