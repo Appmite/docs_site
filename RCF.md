@@ -44,3 +44,11 @@ As [capacidades com referência comercial](https://github.com/Appmite/componente
 ### D4.5 Autoria externa
 
 Seguir o [percurso de autoria e prova](AUTORIA-TEMAS.md) e o [contrato de temas](https://github.com/Appmite/RCF-transversal/blob/dev/TEMAS.md). Documentar os dois padrões e seus modos com recursos do produtor. Para qualquer outro tema explicar o arquivo externo sob gestão do consumidor. Não manter temas de terceiros no projeto, nos exemplos ou nas distribuições. Evidenciar diferenças entre nível de personalização, categoria de uso, formato e suporte efetivo da versão.
+
+### D4.6 Evidência por tarefa e origem do valor
+
+Usar a [ordem de engenharia](https://github.com/Appmite/RCF-transversal/blob/dev/ENGENHARIA.md). Cada demonstração deve apontar para o ID, a tarefa, a revisão do desenho, a versão do artefato e o ambiente comprovado que existirem. Exibir o que ainda falta. Um exemplo de autoria pode explicar uma intenção sem oferecer instalação ou simular resultado verificado.
+
+Na comparação sem script e com integração, apresentar lado a lado a operação, a alternativa e a perda. Em B007, demonstrar como selecionar texto quando a escrita automática falha. Em A041 distinguir selecionar arquivo e controlar a câmera. Em A033 identificar quais operações a tabela de leitura não cobre. Não atribuir classe G3 pela aparência idêntica ou por prova de outro formato.
+
+Na revisão de tema, conduzir da parte ao nome público, ao valor esperado, ao escopo vencedor e ao valor observado no destino. Explicitar se o valor veio da base, família, exceção, preferência de acesso ou consumidor. Reproduzir retirada e falha de versão. Em indisponibilidade do canal, manter o estado de planejamento ou a evidência histórica devidamente identificada. Não redirecionar o exemplo para outra versão como se a prova fosse a mesma.
