@@ -19,3 +19,7 @@ JeanCarloEM
 [Mozilla Public License 2.0](LICENSE)
 
 O [guia por componente](ROTEIROS.md) liga os dez módulos às evidências verificadas e às limitações de cada formato.
+
+## Identidade visual
+
+[Manual da marca Nexo 1.0.0 em PDF](marca/1.0.0/manual-nexo.pdf) · [Arquivos vetoriais e imagens](https://github.com/Appmite/cdn/tree/dev/public/nexo/1.0.0/web). A assinatura Appmite identifica o produto e AppmiteUI identifica o ecossistema.
