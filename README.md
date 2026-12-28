@@ -22,4 +22,6 @@ O [guia por componente](ROTEIROS.md) liga os dez módulos às evidências verifi
 
 ## Identidade visual
 
-[Manual da marca Nexo 1.0.0 em PDF](marca/1.0.0/manual-nexo.pdf) · [Arquivos vetoriais e imagens](https://github.com/Appmite/cdn/tree/dev/public/nexo/1.0.0/web). A assinatura Appmite identifica o produto e AppmiteUI identifica o ecossistema.
+**Atual** · [Manual Élitro 2.0.0](marca/2.0.0/manual-elitro.pdf) · [Vetores e imagens](https://github.com/Appmite/cdn/tree/dev/public/elitro/2.0.0/web)
+
+**Histórico** · [Kit original do Nexo](marca/1.0.0/appmite-nexo.zip) · [Manual da marca Nexo 1.0.0 em PDF](marca/1.0.0/manual-nexo.pdf) · [Arquivos vetoriais e imagens](https://github.com/Appmite/cdn/tree/dev/public/nexo/1.0.0/web). A assinatura Appmite identifica o produto e AppmiteUI identifica o ecossistema.
